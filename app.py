@@ -7,12 +7,12 @@ from src.prediction_pipeline import PredictionPipeline
 # Page config
 st.set_page_config(
     page_title="Twitter Sentiment Analyzer",
-    page_icon="🐦",
+    page_icon="T",
     layout="wide"
 )
 
 # Title
-st.title("🐦 Twitter Sentiment Analyzer")
+st.title("Twitter Sentiment Analyzer")
 st.markdown("**Classifying public sentiment on social media to drive smarter business decisions**")
 st.divider()
 
@@ -57,7 +57,7 @@ with st.sidebar:
 col1, col2 = st.columns(2)
 
 with col1:
-    st.subheader("🔍 Analyze a Tweet")
+    st.subheader("Analyze a Tweet")
     
     user_input = st.text_area(
         "Enter any tweet or comment:",
@@ -85,7 +85,7 @@ with col1:
             st.metric("Confidence Score", confidence)
 
 with col2:
-    st.subheader("📊 Model Performance")
+    st.subheader("Model Performance")
     
     if st.button("Train & Evaluate Model"):
         with st.spinner("Training model on Twitter dataset..."):
